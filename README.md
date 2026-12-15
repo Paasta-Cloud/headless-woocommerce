@@ -1,5 +1,10 @@
 # خانه‌چین: نمونهٔ فروشگاه فارسی Headless WooCommerce
 
+[![Deploy on Paasta](https://paasta.cloud/deploy-button.svg)](https://paasta.cloud/deploy?repository=https%3A%2F%2Fgithub.com%2FPaasta-Cloud%2Fheadless-woocommerce&ref=main)
+
+این دکمه فرم استقرار را با مخزن همین فروشگاه باز می‌کند. پس از ورود، آدرس ووکامرس (`WOOCOMMERCE_URL`)، متغیرهای موردنیاز، منابع و هزینه را بررسی و استقرار را تأیید کنید. این دکمه وردپرس یا ووکامرس ایجاد نمی‌کند. [راهنمای دکمهٔ استقرار](https://paasta.cloud/docs/deploy-button)
+
+
 یک نمونهٔ مستقل و قابل‌تغییر از فروشگاه فارسی RTL با Next.js و WooCommerce Store API. این پروژه وابسته به کد داخلی پاستا یا قالب وردپرس نیست. صفحهٔ محصول، سبد، علاقه‌مندی‌ها، راهنمای خرید، حساب و صورت‌حساب دارد. پرداخت در محل و درگاه زیبال را پشتیبانی می‌کند؛ زیبال در دموی فعلی فقط آزمایشی است.
 
 دموی عمومی: [headless-woocommerce-demo.neda1.paasta.app](https://headless-woocommerce-demo.neda1.paasta.app). این دمو به یک نصب واقعی ووکامرس روی وردپرس اکو پاستا متصل است. مجموعهٔ مرجع شامل ۳۲ کالای صنایع‌دستی با قیمت تومانی است. این کالاها برای نمایش وارد شده‌اند و تا تعیین موجودی واقعی، ناموجود هستند.
